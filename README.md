@@ -1,39 +1,36 @@
-# Introduction
+# Gavin Sorensen
 
-Hi, I'm Gavin, a Computer Science student at the University of Wisconsin – Eau Claire, majoring in Software Engineering with a minor in Artificial Intelligence. I've also worked in Tier 3 hardware support since 2021. My projects include Pokéscript, a programming language I built from scratch in Java, along with team projects in web security and Deep Learning. Right now I'm working on Bug Lang, a joke language in C++ that never crashes because it silently deletes any code that doesn't work.
+**Computer Science student at UW – Eau Claire** | Software Engineering major, AI minor | [Resume](https://github.com/TheGreatDargon/resume/blob/main/Gavin_Sorensen_Resume.pdf)
 
-You can find my projects below, along with what I'm working on now.
+![Java](https://img.shields.io/badge/Java-1F3A5F?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1F3A5F?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-1F3A5F?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F3A5F?style=flat-square)
 
-# Resume
+I've worked in Tier 3 hardware support since 2021. I like building things from scratch, including a programming language where Pokémon battle each other:
 
-[Resume](https://github.com/TheGreatDargon/resume.git)
+```java
+Pokemon pokemon1 = Pokemon("./Pokemons/cybertron_vgc.txt");
+Pokemon pokemon2 = Pokemon("./Pokemons/wolfe_glick.txt");
+spelldatabase "./spelldatabase.txt";
 
-## Current Project - [Bug Lang](https://github.com/TheGreatDargon/bug-lang)
+pokemon1 move4 pokemon2;
+
+if (pokemon2.hp < 0) {
+    print pokemon2.type + " lost the battle";
+}
+```
 
 ## Projects
 
-<hr>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Pokéscript](https://github.com/TheGreatDargon/Pokemon-Scripting-Language) | A scripting language for simulating Pokémon battles | Java |
+| [TorNet Autoencoder](https://github.com/TheGreatDargon/TorNet-Teacher-Student) | Flags tornadoes in radar data as anomalies (team project, AI-assisted) | Python, Keras |
+| [Student Management System](https://github.com/TheGreatDargon/student-management-system) | Security upgrades to a web app, including two-factor login (team project) | Python, Flask |
+| [Music Suggester](https://github.com/TheGreatDargon/Music-Suggester) | Recommends songs that sound like one you upload (team project) | Flask, MySQL |
+| [Pokémon Price Exporter](https://github.com/TheGreatDargon/pokemon_price_exporter) | Desktop app that collects game prices | Python, Tkinter |
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python Logo" width=61 height=50 >
+## Currently building
 
-- [Pokemon Price Exporter](https://github.com/TheGreatDargon/pokemon_price_exporter)
-- [Student Management System](https://github.com/TheGreatDargon/student-management-system)
-
-<hr>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width=61 height=50 />
-
-- [TorNet Teacher Student Model](https://github.com/TheGreatDargon/TorNet-Teacher-Student)
-
-<hr>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width=61 height=50 />
-          
-- [Pokemon Scripting Language](https://github.com/TheGreatDargon/Pokemon-Scripting-Language)
-
-<hr>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" alt="HTML logo" width=61 height=50> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" alt="CSS logo" width=61 height=50> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" alt="Javascript logo" width=61 height=50>
-- [Software Engineering Project](https://github.com/TheGreatDargon/Music-Suggester)
-
-<hr>
+**[Bug Lang](https://github.com/TheGreatDargon/bug-lang)**: a joke language in C++ that never crashes, because it silently deletes any code that doesn't work.
