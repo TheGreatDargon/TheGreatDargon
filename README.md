@@ -19,13 +19,13 @@ Hello I am a new programmer from the University of Wisconsin Eau-Claire. This re
 
 <hr>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width=61 height=50 />
 
 - [TorNet Teacher Student Model](https://github.com/TheGreatDargon/TorNet-Teacher-Student)
 
 <hr>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width=61 height=50 />
           
 - [Pokemon Scripting Language](https://github.com/TheGreatDargon/Pokemon-Scripting-Language)
 
