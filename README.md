@@ -1,6 +1,8 @@
 # Introduction
 
-Hello I am a new programmer from the University of Wisconsin Eau-Claire. This readme will list and link to my public projects, it will also include the project that I am currently working on and the defined goals that I have/have not completed.
+Hi, I'm Gavin, a Computer Science student at the University of Wisconsin – Eau Claire, majoring in Software Engineering with a minor in Artificial Intelligence. I've also worked in Tier 3 hardware support since 2021. My projects include Pokéscript, a programming language I built from scratch in Java, along with team projects in web security and Deep Learning. Right now I'm working on Bug Lang, a joke language in C++ that never crashes because it silently deletes any code that doesn't work.
+
+You can find my projects below, along with what I'm working on now.
 
 # Resume
 
