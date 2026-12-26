@@ -6,7 +6,7 @@ Hello I am a new programmer from the University of Wisconsin Eau-Claire. This re
 
 [Resume](https://github.com/TheGreatDargon/resume.git)
 
-## Current Project - My JavaScript Games
+## Current Project - [Bug Lang](https://github.com/TheGreatDargon/bug-lang)
 
 ## Projects
 
