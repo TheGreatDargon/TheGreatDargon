@@ -2,10 +2,15 @@
 
 **Computer Science student at UW – Eau Claire** | Software Engineering major, AI minor | [Resume](https://github.com/TheGreatDargon/resume/blob/main/Gavin_Sorensen_Resume.pdf)
 
-![Java](https://img.shields.io/badge/Java-1F3A5F?style=flat-square)
-![Python](https://img.shields.io/badge/Python-1F3A5F?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-1F3A5F?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-1F3A5F?style=flat-square)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
+</p>
 
 I've worked in Tier 3 hardware support since 2021. I like building things from scratch, including a programming language where Pokémon battle each other:
 
